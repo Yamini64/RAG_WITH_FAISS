@@ -1,0 +1,14 @@
+numpy
+scipy
+scikit-learn
+pandas
+langchain
+sentence-transformers
+transformers
+torch
+faiss-cpu
+openai
+tqdm
+tiktoken
+accelerate
+datasets
